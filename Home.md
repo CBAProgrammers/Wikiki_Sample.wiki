@@ -2,10 +2,10 @@ Welcome to the Wikiki Sample wiki!
 
 Un test de lien: [Description](Description)
 
-Un graph!!!
+Un flow chart!!!
 ```mermaid
 graph TD;
-A-->B;
+A[Debut]-->B;
 A-->C;
 B-->D;
 C-->D;
