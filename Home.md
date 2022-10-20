@@ -13,8 +13,7 @@ C-->D;
 
 ```mermaid
 classDiagram
-class Transmittal
-{
+class Transmittal{
     +int Bleh
     +string Patate
     +GuessWhat(tip)
