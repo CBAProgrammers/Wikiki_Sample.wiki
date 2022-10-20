@@ -15,9 +15,9 @@ C-->D;
 classDiagram
 class Transmittal
 {
-    int Bleh
-    string Patate
-    GuessWhat(tip)
+    +int Bleh
+    +string Patate
+    +GuessWhat(tip)
 }
 ```
 
