@@ -14,9 +14,9 @@ C-->D;
 ```mermaid
 classDiagram
 class Transmittal{
-    +int Bleh
-    +string Patate
-    +GuessWhat(tip)
+    int Bleh
+    string Patate
+    GuessWhat(tip)
 }
 ```
 
