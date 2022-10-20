@@ -15,11 +15,24 @@ C-->D;
 Un diagram de class!
 ```mermaid
 classDiagram
-class Transmittal{
+class TransmittalTool{
     int Bleh
     string Patate
     GuessWhat(tip)
 }
+
+
+class Drawing{
+    string Name
+    ExportPDF(path)
+}
+
+class Transmittal{
+    List<Drawing> Drawings
+    ExportPDFs()
+}
+
+Transmittal <-->  Drawing
 ```
 
 Un diagram de relations
