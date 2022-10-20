@@ -13,6 +13,7 @@ C-->D;
 
 ```mermaid
 classDiagram
+Class01 --
 Class01 : int Porperty
 Class01 : Methode()
 ```
