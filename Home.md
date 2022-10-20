@@ -11,6 +11,8 @@ B-->D[Fin];
 C-->D;
 ```
 
+
+Un diagram de class!
 ```mermaid
 classDiagram
 class Transmittal{
@@ -18,5 +20,14 @@ class Transmittal{
     string Patate
     GuessWhat(tip)
 }
+```
+
+Un diagram de relations
+
+```mermaid
+erDiagram
+    CUSTOMER ||--o{ ORDER : places
+    ORDER ||--|{ LINE-ITEM : contains
+    CUSTOMER }|..|{ DELIVERY-ADDRESS : uses
 ```
 
