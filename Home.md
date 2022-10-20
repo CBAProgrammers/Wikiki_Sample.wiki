@@ -13,8 +13,7 @@ C-->D;
 
 ```mermaid
 classDiagram
-Class Tool
-Tool : int Count
+Class ToolPatate
 ```
 
 Class01 : int Porperty
