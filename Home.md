@@ -13,7 +13,7 @@ C-->D;
 
 ```mermaid
 classDiagram
-Class ToolPatate
+Transmittal <|-- Drawing
 ```
 
 Class01 : int Porperty
