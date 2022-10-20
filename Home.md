@@ -5,8 +5,8 @@ Un test de lien: [Description](Description)
 Un flow chart!!!
 ```mermaid
 graph TD;
-A[Debut]-->B;
-A-->C;
-B-->D;
+A[Debut]-->B[Option 1];
+A-->C[Option 2];
+B-->D[Fin];
 C-->D;
 ```
