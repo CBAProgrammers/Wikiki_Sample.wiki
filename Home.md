@@ -13,9 +13,6 @@ C-->D;
 
 ```mermaid
 classDiagram
-Transmittal <|-- Drawing
+class Transmittal
 ```
 
-Class01 : int Porperty
-Class01 : Methode()
-```
